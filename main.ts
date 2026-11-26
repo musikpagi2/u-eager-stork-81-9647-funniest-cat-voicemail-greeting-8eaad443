@@ -8,8 +8,11 @@ import { dirname, join } from "node:path";
 // The greeting: a deadpan cat named Miso, mid-crime, recording his own voicemail.
 // Cat-specific (knocking things off tables), first-person cat voice, punch lands
 // in the last word, and it works spoken aloud in a few seconds.
-const GREETING =
-  "Hi, it’s Miso. Leave a message after the beep — I’m busy knocking your phone off the table. Again.";
+const PARTS = [
+  "Hi, it’s Miso. Leave a message after the beep — ",
+  "I’m busy knocking your phone off the table. Again.",
+];
+const GREETING = PARTS.join("");
 
 function main(): void {
   const outDir = process.env.OUTPUT_DIR ?? "/output";
