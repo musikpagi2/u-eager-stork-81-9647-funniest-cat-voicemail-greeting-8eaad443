@@ -1,0 +1,1 @@
+{"description":"Writes one original funny cat voicemail greeting to /output/entry.txt","engines":{"node":">=22.18"},"license":"MIT","main":"main.ts","name":"funniest-cat-voicemail-greeting","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
